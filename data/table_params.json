@@ -1,0 +1,289 @@
+{
+ "meta-llama/Llama-3.1-8B": {
+  "p": 8.03,
+  "moe": false
+ },
+ "meta-llama/Llama-3.1-70B": {
+  "p": 70.6,
+  "moe": false
+ },
+ "mistralai/Mistral-7B-v0.1": {
+  "p": 7.0,
+  "moe": false
+ },
+ "mistralai/Mistral-7B-v0.3": {
+  "p": 7.0,
+  "moe": false
+ },
+ "mistralai/Mistral-Nemo-Base-2407": {
+  "p": 12.2,
+  "moe": false
+ },
+ "mistralai/Mistral-Small-24B-Base-2501": {
+  "p": 24.0,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-0.5B": {
+  "p": 0.49,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-1.5B": {
+  "p": 1.54,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-3B": {
+  "p": 3.0,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-7B": {
+  "p": 7.0,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-14B": {
+  "p": 14.0,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-32B": {
+  "p": 32.0,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-72B": {
+  "p": 72.0,
+  "moe": false
+ },
+ "Qwen/Qwen3-0.6B": {
+  "p": 0.6,
+  "moe": false
+ },
+ "Qwen/Qwen3-1.7B": {
+  "p": 1.7,
+  "moe": false
+ },
+ "Qwen/Qwen3-4B": {
+  "p": 4.0,
+  "moe": false
+ },
+ "Qwen/Qwen3-8B": {
+  "p": 8.0,
+  "moe": false
+ },
+ "Qwen/Qwen3-14B": {
+  "p": 14.0,
+  "moe": false
+ },
+ "Qwen/Qwen3-32B": {
+  "p": 32.0,
+  "moe": false
+ },
+ "01-ai/Yi-1.5-34B": {
+  "p": 34.0,
+  "moe": false
+ },
+ "internlm/internlm2_5-7b": {
+  "p": 7.7,
+  "moe": false
+ },
+ "microsoft/phi-4": {
+  "p": 14.7,
+  "moe": false
+ },
+ "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
+  "p": 7.0,
+  "moe": true
+ },
+ "allenai/OLMo-2-1124-7B": {
+  "p": 7.0,
+  "moe": false
+ },
+ "allenai/OLMo-2-1124-13B": {
+  "p": 13.0,
+  "moe": false
+ },
+ "ibm-granite/granite-3.1-8b-base": {
+  "p": 8.0,
+  "moe": false
+ },
+ "HuggingFaceTB/SmolLM2-1.7B": {
+  "p": 1.7,
+  "moe": false
+ },
+ "microsoft/Phi-3-mini-4k-instruct": {
+  "p": 3.8,
+  "moe": false
+ },
+ "microsoft/Phi-3-medium-4k-instruct": {
+  "p": 14.0,
+  "moe": false
+ },
+ "tiiuae/falcon-7b": {
+  "p": 7.2,
+  "moe": false
+ },
+ "bigcode/starcoder2-7b": {
+  "p": 7.2,
+  "moe": false
+ },
+ "EleutherAI/pythia-6.9b": {
+  "p": 6.9,
+  "moe": false
+ },
+ "facebook/opt-6.7b": {
+  "p": 6.7,
+  "moe": false
+ },
+ "bigscience/bloom-7b1": {
+  "p": 7.1,
+  "moe": false
+ },
+ "mistralai/Mixtral-8x7B-v0.1": {
+  "p": 46.7,
+  "moe": true
+ },
+ "mistralai/Mixtral-8x22B-v0.1": {
+  "p": 141,
+  "moe": true
+ },
+ "Qwen/Qwen3-30B-A3B": {
+  "p": 30.5,
+  "moe": true
+ },
+ "Qwen/Qwen3-235B-A22B": {
+  "p": 235,
+  "moe": true
+ },
+ "Qwen/Qwen1.5-MoE-A2.7B": {
+  "p": 14.3,
+  "moe": true
+ },
+ "allenai/OLMoE-1B-7B-0924": {
+  "p": 6.9,
+  "moe": true
+ },
+ "openai/gpt-oss-20b": {
+  "p": 21,
+  "moe": true
+ },
+ "openai/gpt-oss-120b": {
+  "p": 117,
+  "moe": true
+ },
+ "microsoft/Phi-3.5-MoE-instruct": {
+  "p": 41.9,
+  "moe": true
+ },
+ "ibm-granite/granite-3.1-3b-a800m-base": {
+  "p": 3.3,
+  "moe": false
+ },
+ "deepseek-ai/DeepSeek-V2-Lite": {
+  "p": 15.7,
+  "moe": true
+ },
+ "deepseek-ai/DeepSeek-V2": {
+  "p": 236,
+  "moe": true
+ },
+ "deepseek-ai/DeepSeek-V2.5": {
+  "p": 236,
+  "moe": true
+ },
+ "deepseek-ai/DeepSeek-V3": {
+  "p": 671,
+  "moe": true
+ },
+ "deepseek-ai/DeepSeek-R1": {
+  "p": 671,
+  "moe": true
+ },
+ "moonshotai/Kimi-K2-Instruct": {
+  "p": 1000,
+  "moe": true
+ },
+ "openbmb/MiniCPM3-4B": {
+  "p": 4.1,
+  "moe": false
+ },
+ "Qwen/Qwen3-Next-80B-A3B-Instruct": {
+  "p": 80,
+  "moe": true
+ },
+ "openai-community/gpt2": {
+  "p": 0.124,
+  "moe": false
+ },
+ "deepseek-ai/DeepSeek-V3.2": {
+  "p": 671,
+  "moe": true
+ },
+ "Qwen/Qwen2.5-7B-Instruct": {
+  "p": 7.0,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-1.5B-Instruct": {
+  "p": 1.54,
+  "moe": false
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct": {
+  "p": 0.49,
+  "moe": false
+ },
+ "dphn/dolphin-2.9.1-yi-1.5-34b": {
+  "p": 34.0,
+  "moe": false
+ },
+ "facebook/opt-125m": {
+  "p": 0.125,
+  "moe": false
+ },
+ "meta-llama/Llama-3.1-8B-Instruct": {
+  "p": 8.03,
+  "moe": false
+ },
+ "nvidia/Qwen3.6-35B-A3B-NVFP4": {
+  "p": 35,
+  "moe": true
+ },
+ "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit": {
+  "p": 26,
+  "moe": true
+ },
+ "EleutherAI/pythia-160m": {
+  "p": 0.16,
+  "moe": false
+ },
+ "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic": {
+  "p": 9.0,
+  "moe": false
+ },
+ "NousResearch/Arete-27B": {
+  "p": 27.0,
+  "moe": false
+ },
+ "tencent/Qwen3.8-27B-DSpine-b16": {
+  "p": 27.0,
+  "moe": false
+ },
+ "LiquidAI/LFM3-1.7B": {
+  "p": 1.7,
+  "moe": false
+ },
+ "taobao-mnn/MNN-Pocket-0.3B": {
+  "p": 0.3,
+  "moe": false
+ },
+ "webAI-Official/TwIL-8B": {
+  "p": 8.0,
+  "moe": false
+ },
+ "ccore/Qwen3.5-4B-GLB-3D-Coder": {
+  "p": 4.0,
+  "moe": false
+ },
+ "_files": {
+  "meta-llama/Llama-3.1-8B-Instruct": 4920739232,
+  "openbmb/MiniCPM3-4B": 2469791584,
+  "allenai/OLMoE-1B-7B-0924": 4213512672,
+  "microsoft/Phi-3-mini-4k-instruct": 2393231072,
+  "Qwen/Qwen2.5-1.5B-Instruct": 1117320736
+ }
+}

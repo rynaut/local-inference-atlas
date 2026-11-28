@@ -1,0 +1,31 @@
+{
+ "calibrated_on": "2026-11-20",
+ "median_bits_per_weight": 4.9,
+ "files": {
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+   "gguf": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "file_bytes": 1117320736,
+   "params": 1543714304,
+   "bits_per_weight": 5.79
+  },
+  "meta-llama/Llama-3.1-8B-Instruct": {
+   "gguf": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+   "file_bytes": 4920739232,
+   "params": 8030261248,
+   "bits_per_weight": 4.902
+  },
+  "allenai/OLMoE-1B-7B-0924-Instruct": {
+   "gguf": "olmoe-1b-7b-0924-instruct-q4_k_m.gguf",
+   "file_bytes": 4213512672,
+   "params": 6919161856,
+   "bits_per_weight": 4.872
+  },
+  "openbmb/MiniCPM3-4B": {
+   "gguf": "minicpm3-4b-q4_k_m.gguf",
+   "file_bytes": 2469791584,
+   "params": null,
+   "bits_per_weight": null
+  }
+ },
+ "note": "bits per weight = GGUF file bytes x 8 / safetensors parameter count, over the Q4_K_M files whose repo lists a parameter count (3 of 4); a measured median here, not a general constant; the 1.5B file is higher (embeddings are a bigger share)"
+}

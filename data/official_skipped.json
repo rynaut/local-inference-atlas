@@ -1,0 +1,10 @@
+[
+ {
+  "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "reason": "gated: license not accepted for this token"
+ },
+ {
+  "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "reason": "gated: license not accepted for this token"
+ }
+]

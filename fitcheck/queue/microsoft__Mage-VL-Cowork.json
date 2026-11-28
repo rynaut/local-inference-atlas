@@ -1,0 +1,45 @@
+{
+ "stage": "predicted-only",
+ "model_id": "microsoft/Mage-VL-Cowork",
+ "commit": "6fbe7f91da477c1c73790dbb1f08d001b8626be1",
+ "config_sha256": "b1af304453ea5af1a296aa012ab85402e2e811b693aebfb6a2bbaa8bdd908ee5",
+ "created_at": "2026-10-30T12:13:24.000Z",
+ "checked_at": "2026-11-21T04:50:04+00:00",
+ "downloads": 5687,
+ "likes": 233,
+ "params": 4741793792,
+ "attention": "gqa",
+ "kv_bytes_per_token_fp16": 147456,
+ "kv_basis": "config.json",
+ "weights_mib_estimate": 2769.8,
+ "weights_basis": "estimate: params x 4.90 bits per weight (our Q4_K_M files, data/bpw_calibration.json); not a measured file size",
+ "verdicts": {
+  "6144": {
+   "4k_f16": "fits",
+   "4k_q8_0": "fits",
+   "32k_f16": "exceeds",
+   "32k_q8_0": "fits"
+  },
+  "8192": {
+   "4k_f16": "fits",
+   "4k_q8_0": "fits",
+   "32k_f16": "borderline",
+   "32k_q8_0": "fits"
+  },
+  "12288": {
+   "4k_f16": "fits",
+   "4k_q8_0": "fits",
+   "32k_f16": "fits",
+   "32k_q8_0": "fits"
+  },
+  "24576": {
+   "4k_f16": "fits",
+   "4k_q8_0": "fits",
+   "32k_f16": "fits",
+   "32k_q8_0": "fits"
+  }
+ },
+ "note": "",
+ "measured": null,
+ "limits": "Compute buffer not modelled. Verdict compares weights + KV with the card; the runtime may differ from the config (see MiniCPM3 in docs/fit_table_6gb.md)."
+}

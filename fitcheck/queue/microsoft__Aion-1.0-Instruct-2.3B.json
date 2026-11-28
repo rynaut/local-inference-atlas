@@ -1,0 +1,45 @@
+{
+ "stage": "predicted-only",
+ "model_id": "microsoft/Aion-1.0-Instruct-2.3B",
+ "commit": "28902cbfd9f4e0347d6c853aa1301f5d559b2fc0",
+ "config_sha256": "6bdb33ee26e507289104baf6b9b31a158de01c1d85a521f29bfdea344b4d6328",
+ "created_at": "2026-11-18T17:05:50.000Z",
+ "checked_at": "2026-11-21T04:50:04+00:00",
+ "downloads": 1578,
+ "likes": 174,
+ "params": 2288831488,
+ "attention": "sliding",
+ "kv_bytes_per_token_fp16": null,
+ "kv_basis": "",
+ "weights_mib_estimate": 1337.0,
+ "weights_basis": "estimate: params x 4.90 bits per weight (our Q4_K_M files, data/bpw_calibration.json); not a measured file size",
+ "verdicts": {
+  "6144": {
+   "4k_f16": null,
+   "4k_q8_0": null,
+   "32k_f16": null,
+   "32k_q8_0": null
+  },
+  "8192": {
+   "4k_f16": null,
+   "4k_q8_0": null,
+   "32k_f16": null,
+   "32k_q8_0": null
+  },
+  "12288": {
+   "4k_f16": null,
+   "4k_q8_0": null,
+   "32k_f16": null,
+   "32k_q8_0": null
+  },
+  "24576": {
+   "4k_f16": null,
+   "4k_q8_0": null,
+   "32k_f16": null,
+   "32k_q8_0": null
+  }
+ },
+ "note": "",
+ "measured": null,
+ "limits": "Compute buffer not modelled. Verdict compares weights + KV with the card; the runtime may differ from the config (see MiniCPM3 in docs/fit_table_6gb.md)."
+}
